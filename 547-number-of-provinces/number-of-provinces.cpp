@@ -12,7 +12,7 @@ class DisjointSet{
         if(parent[p]==p){
             return p;
         }
-        return find(parent[p]);
+        return parent[p]=find(parent[p]);
     }
     void uni(int u,int v){
         int ulpu=find(u);
